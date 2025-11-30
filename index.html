@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<title>Khalilo Hacker</title>
+<style>
+body {
+  background: black;
+  color: #00ff00;
+  font-family: monospace;
+  font-size: 18px;
+  padding: 20px;
+}
+</style>
+</head>
+<body>
+<pre id="screen"></pre>
+
+<script>
+let text = `
+[ACCESS GRANTED]
+KHALILO — HACKER TUNISIEN
+------------------------------
+Initialisation...
+Analyse du système cible...
+Connexion aux serveurs distants...
+Chargement des modules...
+Exécution en cours...
+------------------------------
+(blague فقط)
+`;
+
+let i = 0;
+function type() {
+  if (i < text.length) {
+    document.getElementById("screen").textContent += text[i];
+    i++;
+    setTimeout(type, 40);
+  }
+}
+type();
+</script>
+</body>
+</html>
